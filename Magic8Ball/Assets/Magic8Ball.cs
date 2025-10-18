@@ -23,9 +23,13 @@ public class NewBehaviourScript : MonoBehaviour
     };
 
     private List <string> posAnswer = new List<string>
-        { "yur",
-          "yea whatever",
-          "sure"
+        { "Read less, more TV",
+          "Doing things changes things. Not doing things leaves things exactly as they were",
+          "There are three choices in this life: be good, get good, or give up",
+          "Everything sucks. Might as well find something to smile about",
+          "People don't change. They just become more of who they are",
+          "You can't love someone without making yourself open to their problems - their fears",
+          "New is good. Because old ended in death",
     };
     
     [Range(0f, 100f)]
